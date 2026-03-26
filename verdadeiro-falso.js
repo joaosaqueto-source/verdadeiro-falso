@@ -19,3 +19,12 @@ let texto = "alura";
 
 console.log(typeof numero);
 console.log(typeof texto);
+
+let minhavar;
+let varNull = null;
+
+let numero = 3;
+let texto = "alura";
+
+console.log(minhaVar)
+console.log(varnull)
